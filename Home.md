@@ -12,6 +12,9 @@ Start executing below commands in sequence.
 > Connect the Raspberry Pi with a screen over HDMI, also connect a keyboard.
 > Alternatively, scan your network for the Raspberry Pi's IP address and ssh into it.
 > Login with username 'pi' and password 'raspberry'.
+> switch to root user 'sudo su'
+> set password for root 'passwd root'
+> change password for user pi 'passwd pi'
 > We will enable the camera on the device
 
 
@@ -24,21 +27,15 @@ raspi-config
   * select yes to enable ssh service and press enter
   * press enter again to confirm
   * set 256MB Graphic Memory
+  * change the local, timezone and keyboard-layout to your needs
   * press the tab key and press enter on finish
   * accept to reboot the raspberry pi
   * log back in to your raspberry pi
 
 ## Bootstrap - Preparing the Raspbian OS.
 
-Regen our security keys, it's a best practice
-<code>
-/bin/rm -v /etc/ssh/ssh_host_*
-ssh-keygen -t dsa -N "" -f /etc/ssh/ssh_host_dsa_key
-ssh-keygen -t rsa -N "" -f /etc/ssh/ssh_host_rsa_key
-ssh-keygen -t ecdsa -N "" -f /etc/ssh/ssh_host_ecdsa_key
-ssh-keygen -t ed25519 -N "" -f /etc/ssh/ssh_host_ed25519_key
-systemctl restart ssh.service
-</code>
+Install some small tools
+'apt install vim htop iftop iotop -y
 
 ===== Update Firmware - Making sure that your Raspbian firmware is the latest version. =====
 

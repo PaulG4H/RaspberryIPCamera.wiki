@@ -1,13 +1,13 @@
 # Installation procedure for the Raspberry Pi - IP Camera
 
 
-# This procedure was designed on top of a foundation Raspbian Jessie Stretch image with release date 2018-03-13
-# Download the latest Raspbian Jessie Lite image from https://downloads.raspberrypi.org/raspbian_lite_latest
-# Unzip your downloaded image, and write it to SD card with win32 disk imager.
-# Since we will be needing the ssh server we need to activate it: access your sd card and create an empty file 
-# with the name 'ssh' in the root (where u can find cmdlines.txt) folder. (this should be done before your first boot).
-# Boot up your SD card in your Raspberry Pi, and Log into the Raspbian Jessie OS, with pi as username and raspberry as password.
-# Start executing below commands in sequence.
+This procedure was designed on top of a foundation Raspbian Jessie Stretch image with release date 2018-03-13
+Download the latest Raspbian Jessie Lite image from https://downloads.raspberrypi.org/raspbian_lite_latest
+Unzip your downloaded image, and write it to SD card with win32 disk imager.
+Since we will be needing the ssh server we need to activate it: access your sd card and create an empty file 
+with the name 'ssh' in the root (where u can find cmdlines.txt) folder. (this should be done before your first boot).
+Boot up your SD card in your Raspberry Pi, and Log into the Raspbian Jessie OS, with pi as username and raspberry as password.
+Start executing below commands in sequence.
 
 <WRAP center round box 100%>
 Connect the Raspberry Pi with a screen over HDMI, also connect a keyboard.

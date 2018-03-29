@@ -202,6 +202,8 @@ Lastly, open your browser and enter the IP address in the address bar.
 
 `reboot`
 
+**To access the web interface, enter 'admin' as username and 'raspberry' as password.**
+
 # to check
 # add our pi user to www-data group.
 # usermod -a -G www-data pi

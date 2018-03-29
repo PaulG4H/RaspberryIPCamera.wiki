@@ -35,7 +35,7 @@ raspi-config
 ## Bootstrap - Preparing the Raspbian OS.
 
 Install some small tools
-'apt install vim htop iftop iotop -y
+`apt install vim htop iftop iotop -y`
 
 ===== Update Firmware - Making sure that your Raspbian firmware is the latest version. =====
 

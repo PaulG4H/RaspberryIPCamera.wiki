@@ -58,6 +58,8 @@ Install some small tools
 `rm /etc/nginx/sites-enabled/default`
 ### Copy our siteconf into place
 `cp /home/pi/RaspberryIPCamera/DefaultConfigFiles/RaspberryIPCamera.Nginx.Siteconf /etc/nginx/sites-available/RaspberryIPCamera.Nginx.Siteconf`
+### Stretch PHP-FPM Socket is on an other position
+`sed -i 's/fastcgi_pass unix:/var/run/php5-fpm.sock;/fastcgi_pass unix:/var/run/php/php7.0-fpm.sock;/g' /etc/nginx/sites-available/RaspberryIPCamera.Nginx.Siteconf`
 
 ### Lets enable our website
 `ln -s /etc/nginx/sites-available/RaspberryIPCamera.Nginx.Siteconf /etc/nginx/sites-enabled/RaspberryIPCamera.Nginx.Siteconf`

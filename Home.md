@@ -1,4 +1,4 @@
-====== Installation procedure for the Raspberry Pi - IP Camera. ======
+# Installation procedure for the Raspberry Pi - IP Camera
 
 
 # This procedure was designed on top of a foundation Raspbian Jessie Stretch image with release date 2018-03-13

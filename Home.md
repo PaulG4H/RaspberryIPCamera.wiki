@@ -9,12 +9,11 @@ with the name 'ssh' in the root (where u can find cmdlines.txt) folder. (this sh
 Boot up your SD card in your Raspberry Pi, and Log into the Raspbian Jessie OS, with pi as username and raspberry as password.
 Start executing below commands in sequence.
 
-<WRAP center round box 100%>
-Connect the Raspberry Pi with a screen over HDMI, also connect a keyboard.
-Alternatively, scan your network for the Raspberry Pi's IP address and ssh into it.
-Login with username 'pi' and password 'raspberry'.
-We will enable the camera on the device
-</WRAP>
+> Connect the Raspberry Pi with a screen over HDMI, also connect a keyboard.
+> Alternatively, scan your network for the Raspberry Pi's IP address and ssh into it.
+> Login with username 'pi' and password 'raspberry'.
+> We will enable the camera on the device
+
 
 
 raspi-config

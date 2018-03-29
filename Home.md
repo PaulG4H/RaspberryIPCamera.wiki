@@ -37,29 +37,26 @@ raspi-config
 Install some small tools
 `apt install vim htop iftop iotop -y`
 
-===== Update Firmware - Making sure that your Raspbian firmware is the latest version. =====
+## Update Firmware - Making sure that your Raspbian firmware is the latest version.
 
-# update raspbian
-<code>
-apt update && apt -y dist-upgrade
-</code>
+### update raspbian
+`apt update && apt -y dist-upgrade`
 
-===== Download a copy of our git repository and extract it. =====
+## Download a copy of our git repository and extract it.
 
-<code>
-wget -O /home/pi/RaspberryIPCamera.zip https://github.com/ronnyvdbr/RaspberryIPCamera/archive/v1.8-beta.zip
-unzip /home/pi/RaspberryIPCamera.zip -d /home/pi
-rm /home/pi/RaspberryIPCamera.zip
-mv /home/pi/RaspberryIPCamera* /home/pi/RaspberryIPCamera
-</code>
+`wget -O /home/pi/RaspberryIPCamera.zip https://github.com/ronnyvdbr/RaspberryIPCamera/archive/v1.8-beta.zip`
+`unzip /home/pi/RaspberryIPCamera.zip -d /home/pi`
+`rm /home/pi/RaspberryIPCamera.zip`
+`mv /home/pi/RaspberryIPCamera* /home/pi/RaspberryIPCamera`
 
-===== Set-up nginx with php support and enable our Raspberry IP Camera website. =====
 
-# Install nginx with php support.
+## Set-up nginx with php support and enable our Raspberry IP Camera website.
+
+### Install nginx with php support.
   apt -y install nginx php-fpm
-# Disable the default nginx website.
+### Disable the default nginx website.
   rm /etc/nginx/sites-enabled/default
-# Copy our siteconf into place
+### Copy our siteconf into place
 <code>
 cp /home/pi/RaspberryIPCamera/DefaultConfigFiles/RaspberryIPCamera.Nginx.Siteconf /etc/nginx/sites-available/RaspberryIPCamera.Nginx.Siteconf
 </code>

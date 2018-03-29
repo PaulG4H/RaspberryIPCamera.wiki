@@ -28,9 +28,9 @@ raspi-config
   * accept to reboot the raspberry pi
   * log back in to your raspberry pi
 
-===== Bootstrap - Preparing the Raspbian OS. =====
+## Bootstrap - Preparing the Raspbian OS.
 
-# Regen our security keys, it's a best practice
+Regen our security keys, it's a best practice
 <code>
 /bin/rm -v /etc/ssh/ssh_host_*
 ssh-keygen -t dsa -N "" -f /etc/ssh/ssh_host_dsa_key

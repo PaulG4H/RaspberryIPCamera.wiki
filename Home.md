@@ -112,6 +112,7 @@ Install some small tools
 `cd v4l2rtspserver`
 `cmake . && make`
 `make install`
+`cp /root/v4l2rtspserver/armv7l/bin/v4l2rtspserver /usr/local/bin/`
 
 ### Put system service file for RTSP server into place
 `cp /home/pi/RaspberryIPCamera/DefaultConfigFiles/RTSP-Server.service /etc/systemd/system/RTSP-Server.service`
